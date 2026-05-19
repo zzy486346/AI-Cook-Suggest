@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment and local config
+.env
+.env.*
+
+# IDE and notebooks
+.idea/
+.ipynb_checkpoints/
+
+# LangGraph local runtime state
+.langgraph_api/
+
+# Local databases and SQLite sidecar files
+db/*.db
+langchain-study/resources/*.db
+langchain-study/resources/*.db-*
+
+# OS files
+.DS_Store
+Thumbs.db
